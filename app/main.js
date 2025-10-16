@@ -1,4 +1,4 @@
-// app/main.js
+// app/main.js teste 
 import { mountAuthUI, mountFormUI } from './ui.js';
 import { signIn, signOut, signUp, getCurrentUser } from './auth.js';
 import { makeProposalPayload, saveLocal, saveProposalSupabase } from './store.js';

@@ -1,4 +1,4 @@
-// app/store.js
+// app/store.js teste
 import { supabase } from '../supabase.js';
 
 

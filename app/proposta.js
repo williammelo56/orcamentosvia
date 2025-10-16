@@ -1,4 +1,4 @@
-// app/proposta.js
+// app/proposta.js teste
 import { loadLocal } from './store.js';
 import { formatCurrency } from './calc.js';
 

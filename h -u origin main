@@ -21,3 +21,4 @@ core.symlinks=false
 core.ignorecase=true
 remote.origin.url=https://github.com/williammelo56/orcamentosvia
 remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+//teste

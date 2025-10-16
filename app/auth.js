@@ -1,4 +1,4 @@
-// app/auth.js
+// app/auth.js teste
 import { supabase } from '../supabase.js';
 
 

@@ -1,4 +1,4 @@
-// app/ui.js
+// app/ui.js teste
 <label>Qtd. de módulos
 <input id="qtdModulos" type="number" step="1" value="24" />
 </label>

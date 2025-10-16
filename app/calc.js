@@ -1,4 +1,4 @@
-// app/calc.js
+// app/calc.js teste
 export function formatCurrency(v) {
 return (v ?? 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
 }
